@@ -1,0 +1,25 @@
+# ExactCalc batch examples: python3 -m exactcalc --batch examples.txt
+# Exact arithmetic: no floating-point rounding
+0.1 + 0.2
+1/3 + 1/6
+1/3 * 3
+sqrt(9/16)
+# Variables and percent
+price = 250
+tip = price * 12%
+price + tip
+# Units, dimensions, conversion
+distance = 180 km
+speed = 60 km/h
+distance / speed to h
+60 km/h to m/s
+3 m + 200 cm
+1 gal to L
+# Data sizes: GiB is binary, MB is decimal
+size = 2.5 GiB
+size to MiB
+size to MB
+# Functions and powers
+gcd(48, 36)
+fact(5)
+2^10
